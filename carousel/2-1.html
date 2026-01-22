@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Responsive Carousel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+
+    <!--
+    <div class="bg-white p-4 shadow-sm border border-gray-200 max-w-[1500px] mx-auto">
+        <h2 class="text-xl font-bold mb-4">Up to 70% off | Pet products</h2>
+
+        <div class="relative group">
+            
+            <button id="prev-btn" class="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/80 h-[100px] w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 hover:bg-white shadow-md cursor-pointer transition-opacity border-r border-gray-300 rounded-r-md">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                </svg>
+            </button>
+
+            <div id="product-track" class="flex overflow-x-auto scroll-smooth no-scrollbar">
+                
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_34.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_35.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_36.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_37.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_38.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_39.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+                <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_40.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+                 <div class="min-w-[50%] sm:min-w-[33.33%] p-2 bg-white flex items-center justify-center">
+                    <img src="../assets/images/3-pet-product-carousel/image_41.jpg" class="w-full h-auto object-contain" alt="Product" />
+                </div>
+
+            </div>
+
+            <button id="next-btn" class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/80 h-[100px] w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 hover:bg-white shadow-md cursor-pointer transition-opacity border-l border-gray-300 rounded-l-md">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                </svg>
+            </button>
+        </div>
+    </div> -->
+
+    <div class="a-section a-spacing-none a-carousel-container a-carousel-display-area a-carousel-transition-slide" style="width: 100%;" role="region" aria-label="Up to 70% off | Pet products">
+  
+  <div class="a-section a-spacing-medium">
+    <h2 class="a-size-medium a-color-base a-text-normal">
+      <span class="a-size-medium a-color-base a-text-normal">Up to 70% off | Pet products</span>
+    </h2>
+    <div class="a-row a-spacing-top-micro">
+      <a class="a-link-normal" href="/b?node=...">See all offers</a>
+    </div>
+  </div>
+
+  <div class="a-carousel-row a-carousel-has-buttons a-carousel-overlay-buttons a-carousel-page-buttons">
+    
+    <div class="a-carousel-col a-carousel-left">
+      <a class="a-button a-button-image a-carousel-button a-carousel-goto-prev" href="#" tabindex="0">
+        <span class="a-button-inner">
+          <i class="a-icon a-icon-previous"><span class="a-icon-alt">Previous Page</span></i>
+        </span>
+      </a>
+    </div>
+
+    <div class="a-carousel-col a-carousel-center">
+      <div class="a-carousel-viewport">
+        
+        <ol class="a-carousel" role="list">
+          
+          <li class="a-carousel-card" role="listitem" style="margin-left: 0px; width: 200px;">
+            <div class="a-section a-spacing-none a-spacing-top-small">
+              <a class="a-link-normal" href="/dp/B0...">
+                <div class="a-section a-spacing-none a-spacing-top-mini">
+                  <img alt="Product Name" src="https://m.media-amazon.com/images/I/..." class="product-image" height="200px" />
+                </div>
+              </a>
+            </div>
+          </li>
+
+          <li class="a-carousel-card" role="listitem" style="margin-left: 15px; width: 200px;">
+             <div class="a-section a-spacing-none a-spacing-top-small">
+              <a class="a-link-normal" href="/dp/B0...">
+                <div class="a-section a-spacing-none a-spacing-top-mini">
+                  <img alt="Product Name" src="https://m.media-amazon.com/images/I/..." class="product-image" height="200px" />
+                </div>
+              </a>
+            </div>
+          </li>
+
+          </ol>
+      </div>
+    </div>
+
+    <div class="a-carousel-col a-carousel-right">
+      <a class="a-button a-button-image a-carousel-button a-carousel-goto-next" href="#" tabindex="0">
+        <span class="a-button-inner">
+          <i class="a-icon a-icon-next"><span class="a-icon-alt">Next Page</span></i>
+        </span>
+      </a>
+    </div>
+
+  </div>
+</div>
+    <script src="./carosel.js"></script>
+</body>
+</html>

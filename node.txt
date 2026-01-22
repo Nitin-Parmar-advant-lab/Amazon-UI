@@ -1,0 +1,7 @@
+npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch
+
+for live devlpment of tailwind
+npm run dev
+
+for start project
+npx vite
