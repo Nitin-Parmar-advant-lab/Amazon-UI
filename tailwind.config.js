@@ -3,6 +3,7 @@ export default {
   content: [
     "./index.html",
     "./script.js",
+    "./paging/**/*.{html,js}",
     "./assets/**/*.{js,html}",
     "./src/**/*.{css,js}",
   ],

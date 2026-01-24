@@ -18,7 +18,7 @@
 /* In your CSS file */
 @layer components {
     .white-border {
-        @apply hover:outline-1 hover:outline-white p-2 hover:rounded cursor-pointer hover:text-sm transition-all ease-in-out duration-100;
+        @apply hover:outline-1 hover:outline-white p-1 hover:rounded cursor-pointer hover:text-sm transition-all ease-in-out duration-100;
     }
     /* .nav-main-border {
         @apply hover:outline-1 hover:outline-white hover:rounded cursor-pointer transition-all ease-in-out duration-100

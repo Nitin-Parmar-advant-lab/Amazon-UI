@@ -11,10 +11,12 @@
 <body class="bg-gray-200 ">
     <header>
         <nav>
-            <div class="nav-belt flex items-center justify-between p-2 bg-[#131921] text-white fixed top-0 w-full z-50">
+            <div
+                class="nav-belt flex flex-wrap items-center justify-between p-2 bg-[#131921] text-white fixed top-0 w-full z-50">
                 <div class="belt-left flex items-center gap-1 sm:gap-2">
+
                     <div class="amazon-logo flex items-center">
-                        <img src="./assets/logo/Amazon_logo.svg" class="w-10 sm:w-16 md:w-20 m-1 pt-2 invert" />
+                        <img src="./assets/logo/Amazon_logo.svg" class="w-16 sm:w-18 md:w-20 m-1 pt-2 invert" />
                         <p class="text-sm font-bold">.in</p>
                     </div>
 
@@ -29,25 +31,26 @@
                     </div>
                 </div>
 
-                <div class="belt-fill flex-1 mx-2 sm:mx-4 md:mx-6 w-3xl">
-                    <div class="flex rounded-md overflow-hidden">
+                <div class="belt-fill w-full mt-2 md:mt-0 mx-0 md:mx-4 md:flex-1 order-last md:order-0">
+                    <div class="flex rounded-md overflow-hidden h-10">
                         <div
                             class="belt-all hidden sm:flex bg-gray-200 hover:bg-gray-300 cursor-pointer items-center px-4">
                             <p class="text-gray-700 text-xs font-medium whitespace-nowrap">All</p>
 
                         </div>
 
-                        <input type="text" class="flex-1 bg-white text-black px-2 py-1.5 sm:py-2 text-sm outline-none"
+                        <input type="text"
+                            class="flex-1 bg-white text-black px-2 py-1.5 sm:py-2 text-sm outline-none w-full"
                             placeholder="Search Amazon.in">
 
                         <button
-                            class="belt-search bg-[#febd69] hover:bg-[#f3a847] px-2 sm:px-3 flex items-center justify-center">
+                            class="belt-search bg-[#febd69] hover:bg-[#f3a847] px-3 sm:px-4 flex items-center justify-center">
                             <img src="./assets/logo/search.svg" class="w-5 h-5" />
                         </button>
                     </div>
                 </div>
 
-                <div class="belt-right flex items-center gap-2 sm:gap-6">
+                <div class="belt-right flex items-center gap-2 sm:gap-4 md:gap-6 ml-auto md:ml-0">
                     <div class="language hidden md:flex items-center white-border">
                         <img src="./assets/logo/icons8-india-48.png" class="w-5 h-5" />
                         <p class="font-bold text-sm ml-1">EN</p>
@@ -65,81 +68,91 @@
                         <p class="font-bold text-sm leading-tight">& Orders</p>
                     </div>
 
-                    <div class="cart flex items-center white-border relative px-3">
+                    <div class="cart flex items-center white-border relative px-2 md:px-3">
                         <div class="relative">
-                            <img src="./assets/logo/cart.svg" class="w-6 h-6 brightness-0 invert" />
+                            <img src="./assets/logo/cart.svg" class="w-8 h-8 md:w-10 md:h-10 brightness-0 invert" />
                         </div>
                         <p class="font-bold text-sm ml-1 hidden sm:block">Cart</p>
                     </div>
                 </div>
             </div>
 
-            <div id="top" class="nav-main flex items-center justify-between bg-[#232F3E] pt-[65px] text-white">
+            <div id="top"
+                class="nav-main flex items-center justify-between bg-[#232F3E] mt-[100px] md:mt-[60px] text-white">
 
-                <div class="nav-left flex items-center gap-0.5 white-border ml-0.5">
+                <div class="nav-left flex items-center gap-0.5 white-border md:ml-4 ml-2 shrink-0">
                     <img src="./assets/logo/three-line.svg" class="w-5 h-5 brightness-0 invert" />
-                    <p class="text-sm font-bold">All</p>
+                    <p class="text-sm font-bold ml-1">All</p>
                 </div>
 
-                <div class="nav-fill flex items-center gap-2 text-sm overflow-hidden p-2">
-                    <h2 class="white-border hidden xss:block">Mobiles</h2>
-                    <h2 class="white-border hidden xs:block">MX Player</h2>
-                    <h2 class="white-border hidden sm:block">Sell</h2>
-                    <h2 class="white-border hidden md:block">Best Sellers</h2>
-                    <h2 class="white-border hidden lg:block">Today's Deals</h2>
-                    <h2 class="white-border hidden xl:block">Customer Service</h2>
-                    <h2 class="white-border hidden 2xl:block">Prime</h2>
-                    <h2 class="white-border hidden 3xl:block">New Releases</h2>
-                    <h2 class="white-border hidden 4xl:block">Amazon Pay</h2>
-                    <h2 class="white-border hidden 5xl:block">Fashion</h2>
-                    <h2 class="white-border hidden 6xl:block">Fresh</h2>
-                    <h2 class="white-border hidden 7xl:block">Electronics</h2>
+                <div
+                    class="nav-fill flex items-center gap-4 sm:gap-6 text-sm overflow-hidden p-2 px-4 whitespace-nowrap ">
+                    <h2 class="white-border block">Mobiles</h2>
+                    <h2 class="white-border block">MX Player</h2>
+                    <h2 class="white-border block">Sell</h2>
+                    <h2 class="white-border block">Best Sellers</h2>
+                    <h2 class="white-border block">Today's Deals</h2>
+                    <h2 class="white-border block">Customer Service</h2>
+                    <h2 class="white-border hidden sm:block">Prime</h2>
+                    <h2 class="white-border hidden md:block">New Releases</h2>
+                    <h2 class="white-border hidden lg:block">Amazon Pay</h2>
+                    <h2 class="white-border hidden xl:block">Fashion</h2>
+                    <h2 class="white-border hidden 2xl:block">Fresh</h2>
+                    <h2 class="white-border hidden 3xl:block">Electronics</h2>
                 </div>
-                <div class="nav-right">
-                    <img src="./assets/images/image_3.jpg" class="w-auto object-contain" alt="Banner" />
+                <div class="nav-right hidden md:block">
+                    <img src="./assets/images/image_3.jpg" class="w-auto h-8 object-contain" alt="Banner" />
                 </div>
             </div>
         </nav>
     </header>
 
-    <main class="w-full ">
+    <main class="w-full relative">
 
-        <div class="main-hero mx-auto max-w-375 px-4 mb-49 ">
+        <div class="main-hero mx-auto max-w-375 relative z-0 mb-10 sm:mb-49 ">
             <div class="carousel relative overflow-hidden group items-center justify-center ">
                 <div class="track flex transition-transform duration-500 ease-out ">
-                    <div class="item min-w-full">
-                        <img src="../assets/images/1-hero-carousel/image_5.jpg" alt="Hero 2" class="w-full h-full">
+                    <div class="item min-w-full relative">
+                        <img src="../assets/images/1-hero-carousel/image_5.jpg" alt="Hero 1"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full">
-                        <img src="../assets/images/1-hero-carousel/image_4.jpg" alt="Hero 1" class="w-full h-full">
+                    <div class="item min-w-full relative">
+                        <img src="../assets/images/1-hero-carousel/image_4.jpg" alt="Hero 2"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_6.jpg" alt="Hero 3" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_6.jpg" alt="Hero 3"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_7.jpg" alt="Hero 4" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_7.jpg" alt="Hero 4"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_8.jpg" alt="Hero 5" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_8.jpg" alt="Hero 5"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_9.jpg" alt="Hero 5" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_9.jpg" alt="Hero 5"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_10.jpg" alt="Hero 5" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_10.jpg" alt="Hero 5"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
-                    <div class="item min-w-full ">
-                        <img src="../assets/images/1-hero-carousel/image_11.jpg" alt="Hero 5" class="w-full h-full">
+                    <div class="item min-w-full relative ">
+                        <img src="../assets/images/1-hero-carousel/image_11.jpg" alt="Hero 5"
+                            class="w-full h-[250px] sm:h-auto object-cover object-top">
                     </div>
                 </div>
 
                 <button
-                    class="prev absolute left-7 top-1/5 -translate-y-1/2 text-black group-hover:opacity-100 hover:scale-150 ease-in-out duration-300 z-50">
-                    <img src="../assets/logo/left-arrow.svg" alt="">
+                    class="prev absolute left-2 sm:left-7 top-1/5 -translate-y-1/2 text-black group-hover:opacity-100 hover:scale-150 ease-in-out duration-300 z-50">
+                    <img src="./assets/logo/left-arrow.svg" class="w-6 md:w-auto h-6 md:h-auto" alt="">
                 </button>
                 <button
-                    class="next absolute right-7 top-1/5 -translate-y-1/2 text-black group-hover:opacity-100 hover:scale-150 ease-in-out duration-300 z-50">
-                    <img src="../assets/logo/right-arrow.svg" alt="">
+                    class="next absolute right-2 sm:right-7 top-1/5 -translate-y-1/2 text-black group-hover:opacity-100 hover:scale-150 ease-in-out duration-300 z-50">
+                    <img src="./assets/logo/right-arrow.svg" class="w-6 md:w-auto h-6 md:h-auto" alt="">
                 </button>
                 <!-- 
                 <div class="absolute bottom-0 left-0 w-full h-1/2
@@ -148,109 +161,93 @@
                 pointer-events-none z-2"></div> -->
 
                 <div
-                    class="absolute bottom-0 left-0 w-full h-1/2 bg-linear-to-t from-gray-200 via-gray-200/40 to-transparent pointer-events-none z--2">
+                    class="absolute bottom-0 left-0 w-full h-1/2 bg-linear-to-t from-gray-200 via-gray-200/40 to-transparent pointer-events-none ">
                 </div>
             </div>
 
         </div>
 
-        <div class="px-4 w-full">
-            <div class="card-product flex justify-center items-center relative -mt-133 overflow-hidden ">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-4 max-w-375">
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
+        <div class="px-2 sm:px-6 w-full relative z-10 -mt-45 sm:-mt-90 md:-mt-100  xl:-mt-135">
+            <div class="card-product flex justify-center items-center overflow-hidden">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 w-full max-w-369">
+
+                    <div class="card-normal flex flex-col w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                            <h2>Shop by brand | Deals on top smartphones</h2>
                         </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
+                        <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
                             <div class="img-1 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
-                                </div>
+                                <div class="img-details">Samsung | Starting ₹7,499</div>
                             </div>
                             <div class="img-2 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
+                                <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
                             </div>
                             <div class="img-3 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
+                                <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
                             </div>
                             <div class="img-4 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
+                                <div class="img-details">iQOO | Starting ₹10,999</div>
                             </div>
                         </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
+                        <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
                             <a href="#">See all offers</a>
                         </div>
                     </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Up tp 70% off | Truly wireless earbuds, headphones & more</h2>
-                        </div>
 
-                        <div class="img-main px-5 pb-0.5 ">
+                    <div class="card-normal flex flex-col w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                            <h2>Up to 70% off | Truly wireless earbuds, headphones & more</h2>
+                        </div>
+                        <div class="img-main px-5 pb-1 flex justify-center">
                             <img src="../assets/images/2.1-product-card/image_16.jpg" alt="img-main"
-                                class="w-[350px] h-auto">
+                                class="w-full h-auto object-center max-h-[250px]">
                         </div>
-
-                        <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
+                        <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
                             <a href="#">See all offers</a>
                         </div>
                     </div>
 
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
+                    <div class="card-normal flex flex-col w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                            <h2>Shop by brand | Deals on top smartphones</h2>
                         </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
+                        <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
                             <div class="img-1 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
-                                </div>
+                                <div class="img-details">Samsung | Starting ₹7,499</div>
                             </div>
                             <div class="img-2 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
+                                <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
                             </div>
                             <div class="img-3 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
+                                <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
                             </div>
                             <div class="img-4 pb-1">
                                 <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
                                     class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
+                                <div class="img-details">iQOO | Starting ₹10,999</div>
                             </div>
                         </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
+                        <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
                             <a href="#">See all offers</a>
                         </div>
                     </div>
 
-                    <div class="sign-in-card flex flex-col items-center">
-                        <div class="card-normal flex flex-col w-full bg-white pt-5 pb-3.5 shadow-md">
+                    <div class="sign-in-card flex flex-col items-center w-full h-full">
+                        <div class="card-normal flex flex-col w-full bg-white pt-5 pb-3.5 shadow-md mb-4">
                             <div class="title-card px-5 mb-3 font-bold text-xl font-sans">
                                 <h2>Sign in for your best experience</h2>
                             </div>
@@ -261,208 +258,184 @@
                                 </button>
                             </div>
                         </div>
-
-                        <div class="img-main px-5 pb-2 mt-auto">
+                        <div class="img-main px-5 pb-2 mt-auto hidden sm:block">
                             <img src="assets/images/2.1-product-card/iphone_air.jpg" alt="Promo Image"
-                                class="w-65 h-auto object-contain cursor-pointer hover:opacity-90">
+                                class="w-65 h-auto object-contain cursor-pointer">
                         </div>
                     </div>
 
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card  px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Up tp 75% off | Electronics & Accessories</h2>
-                        </div>
+                    <div class="card-normal hidden md:block  w-full bg-white pt-5 pb-3.5">
+                        <div class="flex flex-col">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Up tp 75% off | Electronics & Accessories</h2>
+                            </div>
 
-                        <div class="img-main px-5 pb-0.5 ">
-                            <img src="../assets/images/2.1-product-card/image_21.jpg" alt="img-main"
-                                class="w-[350px] h-auto">
-                        </div>
+                            <div class="img-main px-5 pb-1 flex justify-center">
+                                <img src="../assets/images/2.1-product-card/image_21.jpg" alt="img-main"
+                                    class="w-full h-auto object-center max-h-[250px]">
+                            </div>
 
-                        <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
+                            <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
+                                <a href="#">See all offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
+                                </div>
+                            </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
+                                </div>
+                            </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
+                                </div>
+                            </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
-                                </div>
-                            </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
-                        </div>
-                    </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
-                                </div>
-                            </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
-                        </div>
-                    </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_12.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
-                                </div>
-                            </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_13.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_14.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/2.1-product-card/image_15.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>
 
 
-        <div class="pet-product-carousel mt-8 mb-4 w-full">
+        <div class="pet-product-carousel mt-2 md:mt-6 w-full px-2 sm:px-4">
             <div class="origin-top flex justify-center items-center">
 
-                <div class="  max-w-363 bg-white p-5 shadow-sm border border-gray-200">
+                <div class="w-full max-w-369 bg-white p-5 shadow-sm border border-gray-200">
 
                     <h2 class="text-xl font-bold mb-4">Up to 70% off | Pet products</h2>
                     <div class="relative group">
 
-                        <div id="" class="product-track flex gap-4 overflow-x-auto scroll-smooth no-scrollbar py-2">
+                        <div class="product-track flex gap-4 overflow-x-auto scroll-smooth no-scrollbar py-2">
 
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_34.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_35.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_36.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_37.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_38.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_39.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_40.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
-
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_41.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
                                 <img src="../assets/images/3-pet-product-carousel/image_42.jpg"
-                                    class=" h-full object-contain " alt="Product" />
+                                    class="h-40 sm:h-auto object-contain" alt="Product" />
                             </div>
 
                         </div>
@@ -483,69 +456,69 @@
             </div>
         </div>
 
-        <div class="book-carousel mt-8 mb-4 w-full">
-            <div class="origin-top flex justify-center items-center w-full">
+        <div class="book-carousel mt-4 md:mt-4 w-full px-2 sm:px-4">
+            <div class="origin-top flex justify-center items-center">
 
-                <div class="max-w-363 bg-white p-5 shadow-sm border border-gray-200">
+                <div class="w-full max-w-369 bg-white p-5 shadow-sm border border-gray-200">
 
                     <h2 class="text-xl font-bold mb-4">Up to 70% off | Pet products</h2>
                     <div class="relative group">
 
-                        <div id="" class="product-track flex gap-4 overflow-x-auto scroll-smooth no-scrollbar py-2">
+                        <div class="product-track flex gap-4 overflow-x-auto scroll-smooth no-scrollbar py-2">
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_58.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_58.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_59.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_59.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_60.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_60.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_61.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_61.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_62.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_62.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_63.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_63.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_64.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_64.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_65.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_65.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_66.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_66.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_67.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_67.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
                             <div
-                                class="shrink-0 w-40 md:w-44 lg:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
-                                <img src="../assets/images/4-book-carousel/image_68.jpg" class=" h-full object-contain "
-                                    alt="Product" />
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_68.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
 
 
@@ -567,288 +540,262 @@
             </div>
         </div>
 
-        <div class="px-4 w-full">
+
+        <div class="card-product mt-4 md:mt-6 px-4 w-full">
             <div class="card-product flex justify-center items-center overflow-hidden ">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-4 max-w-375">
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card  px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Up tp 75% off | Electronics & Accessories</h2>
-                        </div>
-                        <div class="img-main px-5 pb-0.5 ">
-                            <img src="assets/images/5-product-card-again/image_85.jpg" alt="img-main"
-                                class="w-[350px] h-auto">
-                        </div>
-                        <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-4 w-full max-w-369">
+                    <div class="card-normal w-full bg-white pt-5 pb-3.5">
+                        <div class="flex flex-col">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Up tp 75% off | Electronics & Accessories</h2>
+                            </div>
+
+                            <div class="img-main px-5 pb-1 flex justify-center">
+                                <img src="../assets/images/5-product-card-again/image_85.jpg" alt="img-main"
+                                    class="w-full h-auto object-center max-h-[250px]">
+                            </div>
+
+                            <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
+                                <a href="#">See all offers</a>
+                            </div>
                         </div>
                     </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="assets/images/5-product-card-again/image_90.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
+                    <div class="card-normal w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_86.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_87.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_88.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_89.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
                                 </div>
                             </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_91.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
                             </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_92.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_93.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
                         </div>
                     </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_94.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_95.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_96.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_97.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_94.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
                                 </div>
                             </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_95.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
                             </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_96.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_97.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
                         </div>
                     </div>
-                    <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                        <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                            <h2>Shop by brancd | Deals on top smartphones</h2>
-                        </div>
-                        <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                            <div class="img-1 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_86.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Samsung | Starting ₹7,499
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_90.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_91.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_92.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_93.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
                                 </div>
                             </div>
-                            <div class="img-2 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_87.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    Apple | Starting ₹50,299<sup>*</sup>
-                                </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
                             </div>
-                            <div class="img-3 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_88.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    OnePlus | Starting ₹29,999<sup>*</sup>
-                                </div>
-                            </div>
-                            <div class="img-4 pb-1">
-                                <img src="../assets/images/5-product-card-again/image_89.jpg" alt="product-1"
-                                    class="pb-0.5">
-                                <div class="img-details">
-                                    iQOO | Starting ₹10,999
-                                </div>
-                            </div>
-                        </div>
-                        <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                            <a href="#">See all offers</a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="marketing-baner w-full flex justify-center items-center">
-            <div class="bg-white max-w-375 mt-5 p-5">
+        <div class="marketing-baner w-full flex justify-center mt-4 md:mt-6 items-center">
+            <div class="bg-white max-w-369  p-5">
                 <img src="../assets/images/Dubai.jpg" class="object-contain w-full h-auto">
             </div>
         </div>
 
-        <div class="sponser-baner w-full flex justify-center items-center mb-4">
-            <div class="bg-white mt-5 p-4 lg:mx-40 flex max-w-375 justify-center items-center">
-                <div class=" flex items-center justify-center">
-                    <img src="../assets/images/lenovo_laptop.jpg" class="object-contain w-80 h-60">
+        <div class="sponser-baner w-full flex justify-center items-center mt-4 md:mt-6 px-2 border-amber-200">
+            <div class="bg-white p-4 lg:mx-40 flex flex-col md:flex-row max-w-375 justify-center items-center">
+                <div class=" flex items-center justify-center mb-4">
+                    <img src="../assets/images/lenovo_laptop.jpg"
+                        class="object-contain w-full max-w-45 md:max-w-60 h-auto">
                 </div>
-                <div class="flex flex-col justify-center w-150">
-                    <h2 class="md:text-2xl font-bold mb-2">Lenovo Legion Pro 5 2025 Intel Core Ultra 7 255HX | NVIDIA
+                <div class="flex flex-col justify-center w-full md:w-1/2 md:pl-8 md:text-left text-center">
+                    <h2 class="md:text-xl text-md font-bold mb-2">Lenovo Legion Pro 5 2025 Intel Core Ultra 7 255HX |
+                        NVIDIA
                         RTX 5060 8GB </h2>
-                    <p class="text-lg font-semibold mb-2 w-2 flex flex-row items-row">Rs.1,92,000 </p>
-                    <button class="bg-amber-500 text-black p-2 rounded-full hover:bg-amber-700 cursor-pointer ">Shop
+                    <p class="md:text-lg text-md font-semibold mb-2 ">Rs.1,92,000 </p>
+                    <button
+                        class="bg-amber-500 text-black p-2 rounded-full hover:bg-amber-700 cursor-pointer md:w-auto w-full">Shop
                         now</button>
                 </div>
             </div>
         </div>
 
 
-        <div class="card-product">
-            <div class="px-4 w-full">
-                <div class="card-product flex justify-center items-center overflow-hidden ">
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-4 max-w-375">
-                        <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                            <div class="title-card  px-5 mb-2.5 font-bold text-xl font-sans">
+        <div class="card-product mt-4 md:mt-6 px-4 w-full">
+            <div class="card-product flex justify-center items-center overflow-hidden ">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-4 w-full max-w-369">
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5">
+                        <div class="flex flex-col">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
                                 <h2>Up tp 75% off | Electronics & Accessories</h2>
                             </div>
-                            <div class="img-main px-5 pb-0.5 ">
-                                <img src="assets/images/5-product-card-again/image_85.jpg" alt="img-main"
-                                    class="w-[350px] h-auto">
+
+                            <div class="img-main px-5 pb-1 flex justify-center">
+                                <img src="../assets/images/5-product-card-again/image_85.jpg" alt="img-main"
+                                    class="w-full h-auto object-center max-h-[250px]">
                             </div>
+
                             <div class="footer-card px-[20px] text-xs font-sans text-blue-900">
                                 <a href="#">See all offers</a>
                             </div>
                         </div>
-                        <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                            <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                                <h2>Shop by brancd | Deals on top smartphones</h2>
+                    </div>
+                    <div class="card-normal hidden md:block w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
                             </div>
-                            <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                                <div class="img-1 pb-1">
-                                    <img src="assets/images/5-product-card-again/image_90.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        Samsung | Starting ₹7,499
-                                    </div>
-                                </div>
-                                <div class="img-2 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_91.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        Apple | Starting ₹50,299<sup>*</sup>
-                                    </div>
-                                </div>
-                                <div class="img-3 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_92.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        OnePlus | Starting ₹29,999<sup>*</sup>
-                                    </div>
-                                </div>
-                                <div class="img-4 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_93.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        iQOO | Starting ₹10,999
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                                <a href="#">See all offers</a>
-                            </div>
-                        </div>
-                        <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                            <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                                <h2>Shop by brancd | Deals on top smartphones</h2>
-                            </div>
-                            <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
-                                <div class="img-1 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_94.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        Samsung | Starting ₹7,499
-                                    </div>
-                                </div>
-                                <div class="img-2 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_95.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        Apple | Starting ₹50,299<sup>*</sup>
-                                    </div>
-                                </div>
-                                <div class="img-3 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_96.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        OnePlus | Starting ₹29,999<sup>*</sup>
-                                    </div>
-                                </div>
-                                <div class="img-4 pb-1">
-                                    <img src="../assets/images/5-product-card-again/image_97.jpg" alt="product-1"
-                                        class="pb-0.5">
-                                    <div class="img-details">
-                                        iQOO | Starting ₹10,999
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="footer-card px-5 text-xs font-sans text-blue-900">
-                                <a href="#">See all offers</a>
-                            </div>
-                        </div>
-                        <div class="card-normal flex flex-col w-87.5 bg-white pt-5 pb-3.5">
-                            <div class="title-card px-5 mb-2.5 font-bold text-xl font-sans">
-                                <h2>Shop by brancd | Deals on top smartphones</h2>
-                            </div>
-                            <div class="image-card grid grid-cols-2 gap-2 px-5 ont-medium text-xs mb-2.5 font-sans">
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
                                 <div class="img-1 pb-1">
                                     <img src="../assets/images/5-product-card-again/image_86.jpg" alt="product-1"
                                         class="pb-0.5">
-                                    <div class="img-details">
-                                        Samsung | Starting ₹7,499
-                                    </div>
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
                                 </div>
                                 <div class="img-2 pb-1">
                                     <img src="../assets/images/5-product-card-again/image_87.jpg" alt="product-1"
                                         class="pb-0.5">
-                                    <div class="img-details">
-                                        Apple | Starting ₹50,299<sup>*</sup>
-                                    </div>
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
                                 </div>
                                 <div class="img-3 pb-1">
                                     <img src="../assets/images/5-product-card-again/image_88.jpg" alt="product-1"
                                         class="pb-0.5">
-                                    <div class="img-details">
-                                        OnePlus | Starting ₹29,999<sup>*</sup>
-                                    </div>
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
                                 </div>
                                 <div class="img-4 pb-1">
                                     <img src="../assets/images/5-product-card-again/image_89.jpg" alt="product-1"
                                         class="pb-0.5">
-                                    <div class="img-details">
-                                        iQOO | Starting ₹10,999
-                                    </div>
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
                                 </div>
                             </div>
-                            <div class="footer-card px-5 text-xs font-sans text-blue-900">
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-normal w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_95.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_96.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_97.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_94.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
+                                </div>
+                            </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
+                                <a href="#">See all offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-normal w-full bg-white pt-5 pb-3.5 h-full">
+                        <div class="flex flex-col ">
+                            <div class="title-card px-5 mb-2.5 font-bold text-lg font-sans">
+                                <h2>Shop by brand | Deals on top smartphones</h2>
+                            </div>
+                            <div class="image-card grid grid-cols-2 gap-2 px-5 font-medium text-xs mb-2.5 font-sans">
+                                <div class="img-1 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_90.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Samsung | Starting ₹7,499</div>
+                                </div>
+                                <div class="img-2 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_91.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">Apple | Starting ₹50,299<sup>*</sup></div>
+                                </div>
+                                <div class="img-3 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_92.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">OnePlus | Starting ₹29,999<sup>*</sup></div>
+                                </div>
+                                <div class="img-4 pb-1">
+                                    <img src="../assets/images/5-product-card-again/image_93.jpg" alt="product-1"
+                                        class="pb-0.5">
+                                    <div class="img-details">iQOO | Starting ₹10,999</div>
+                                </div>
+                            </div>
+                            <div class="footer-card px-5 text-xs font-sans text-blue-900 mt-auto">
                                 <a href="#">See all offers</a>
                             </div>
                         </div>
@@ -857,52 +804,167 @@
             </div>
         </div>
 
-        <div class="smartphone-carousel-indetail font-sans flex justify-center items-center w-full">
-            <div class="smartphone-carousel mt-8 mb-4 w-full">
-                <div class="origin-top flex justify-center items-center">
+        <div class="amazon-video-section mt-4 md:mt-6 w-full px-2 sm:px-4">
+            <div class="max-w-369 mx-auto bg-white p-5 border border-gray-200 shadow-sm rounded-sm">
 
-                    <div class="max-w-363 bg-gray-100 p-5 shadow-sm border border-gray-200 relative group">
+                <h2 class="text-xl font-bold text-[#0F1111] mb-4">
+                    Amazon LIVE - Watch, Chat & Shop
+                </h2>
 
-                        <div class="flex justify-between items-center mb-4 border-b border-gray-100 pb-2">
-                            <h2 class="text-xl font-bold text-[#0F1111]">Customers who viewed items in your browsing
-                                history also viewed</h2>
+                <div class="flex flex-col lg:flex-row gap-5">
 
-                            <div class="text-sm text-[#565959]">
-                                <span id="page-indicator">Page 1 of 1</span>
-                                <span class="px-1">|</span>
-                                <button onclick="startOver()"
-                                    class="hover:text-[#C7511F] hover:underline cursor-pointer">Start over</button>
+                    <div class="w-full lg:w-[40%] xl:w-[35%] shrink-0">
+                        <div
+                            class="relative group/video rounded-sm overflow-hidden bg-black aspect-video lg:aspect-4/3 xl:aspect-video shadow-inner">
+                            <iframe class="w-full h-full"
+                                src="https://www.youtube.com/embed/gQQ3Z5IyG3U?autoplay=1&mute=1&controls=0&loop=1&playlist=gQQ3Z5IyG3U"
+                                title="Amazon Live" frameborder="0" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[60%] xl:w-[65%] relative group overflow-hidden">
+                        <div class="product-track flex gap-4 overflow-x-auto scroll-smooth no-scrollbar py-2">
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_58.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
                             </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_59.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_60.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_61.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_62.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_63.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_64.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_65.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_66.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_67.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+                            <div
+                                class="shrink-0 w-36 sm:w-40 md:w-48 flex flex-col items-center justify-center bg-gray-50 cursor-pointer hover:opacity-90">
+                                <img src="../assets/images/4-book-carousel/image_68.jpg"
+                                    class="h-40 sm:h-52 object-contain " alt="Product" />
+                            </div>
+
+
                         </div>
 
-                        <div class="relative">
+                        <button
+                            class="prev-btn absolute left-0 top-[90px] -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-20 w-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-r-md hover:bg-white">
+                            <img src="../assets/logo/left-arrow.svg" class="w-5 h-5" alt="Previous">
+                        </button>
 
-                            <button onclick="changePage(-1)" id="prev-btn"
-                                class="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-24 w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity hover:bg-white cursor-pointer rounded-r-md disabled:opacity-0">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                                    stroke="currentColor" class="w-6 h-6">
-                                    <path stroke-linecap="round" stroke-linejoin="round"
-                                        d="M15.75 19.5L8.25 12l7.5-7.5" />
-                                </svg>
-                            </button>
-
-                            <div id="product-container"
-                                class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 min-h-[400px]">
-                            </div>
-
-                            <button onclick="changePage(1)" id="next-btn"
-                                class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-24 w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity hover:bg-white cursor-pointer rounded-l-md">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                                    stroke="currentColor" class="w-6 h-6">
-                                    <path stroke-linecap="round" stroke-linejoin="round"
-                                        d="M8.25 4.5l7.5 7.5-7.5 7.5" />
-                                </svg>
-                            </button>
-                        </div>
-
+                        <button
+                            class="next-btn absolute right-0 top-[90px] -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-20 w-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-l-md hover:bg-white">
+                            <img src="../assets/logo/right-arrow.svg" class="w-5 h-5" alt="Next">
+                        </button>
                     </div>
                 </div>
+            </div>
+        </div>
 
+
+
+
+        <div class="smartphone-carousel-indetail mt-4 md:mt-6 font-sans flex justify-center items-center w-full">
+            <div class="smartphone-carousel mb-4 w-full">
+                <div class="origin-top flex justify-center items-center">
+
+                    <div class="p-4 mx-auto max-w-[1500px] w-full">
+                        <div
+                            class="smartphone-carousel-indetail bg-white p-5 border border-gray-200 shadow-sm relative group">
+
+                            <div
+                                class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-2 border-b pb-2">
+                                <h2 class="text-lg sm:text-xl font-bold text-[#0F1111]">
+                                    Customers who viewed items in your browsing history also viewed
+                                </h2>
+
+                                <div class="text-sm text-[#565959] hidden lg:block">
+                                    <div class="flex items-center gap-2">
+                                        <span id="page-indicator">Page 1 of 4</span>
+                                        <span>|</span>
+                                        <button onclick="startOver()"
+                                            class="text-[#007185] hover:text-[#C7511F] hover:underline cursor-pointer">
+                                            Start over
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="relative">
+                                <button onclick="changePage(-1)" id="prev-btn"
+                                    class="hidden md:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-24 w-12 items-center justify-center opacity-0 group-hover:opacity-100 cursor-pointer rounded-r-md">
+                                    <img src="./assets/logo/left-arrow.svg" class="w-6 md:w-auto h-6 md:h-auto" alt="">
+                                </button>
+
+                                <div id="product-container"
+                                    class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 min-h-[400px]">
+                                </div>
+
+                                <button onclick="changePage(1)" id="next-btn"
+                                    class="hidden md:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 border border-gray-300 shadow-md h-24 w-12 items-center justify-center opacity-0 group-hover:opacity-100 cursor-pointer rounded-r-md">
+                                    <img src="./assets/logo/right-arrow.svg" class="w-6 md:w-auto h-6 md:h-auto" alt="">
+                                </button>
+                            </div>
+
+                            <div class="text-sm text-[#565959] flex items-center justify-center gap-2 lg:hidden mt-4">
+                                <span id="page-indicator">Page 1 of 4</span>
+                                <span>|</span>
+                                <button onclick="startOver()"
+                                    class="text-[#007185] hover:text-[#C7511F] hover:underline cursor-pointer">
+                                    Start over
+                                </button>
+                            </div>
+
+                            <div class="flex lg:hidden justify-center gap-4 pt-4">
+                                <button onclick="changePage(-1)"
+                                    class="flex-1 bg-gray-100 border border-gray-300 py-3 rounded-lg font-bold active:bg-gray-200">
+                                    Previous
+                                </button>
+                                <button onclick="changePage(1)"
+                                    class="flex-1 bg-gray-100 border border-gray-300 py-3 rounded-lg font-bold active:bg-gray-200">
+                                    Next
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 

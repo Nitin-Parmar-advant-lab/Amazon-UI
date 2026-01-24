@@ -1,3 +1,4 @@
+// limiterd tarte with xero here carousel code my
 /*
 document.querySelectorAll('.carousel').forEach(carousel => {
   const track = carousel.querySelector('.track');
@@ -45,7 +46,7 @@ document.querySelectorAll('.carousel').forEach(carousel => {
 
 
 
-
+// infinite main hero carousel
 document.querySelectorAll('.carousel').forEach(carousel => {
   const track = carousel.querySelector('.track');
   const items = track.querySelectorAll('.item');
@@ -118,6 +119,7 @@ document.querySelectorAll('.carousel').forEach(carousel => {
 });
 
 
+// second carosule code
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Select the elements
   const track = document.getElementById("product-track");
